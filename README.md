@@ -21,8 +21,8 @@ Prerequisites:
 2. Libraries: See requirements.txt
 
 Installation:
-Clone the repository: git clone https://github.com/your-username/supply-chain-moo.git
-Navigate to the directory: cd supply-chain-moo
+Clone the repository: git clone https://github.com/Sandeepraju-42/Multi-Objective-Optimization-for-Supply-Chain.git
+Navigate to the directory: cd Multi-Objective-Optimization-for-Supply-Chain
 Install dependencies: pip install -r requirements.txt
 
 Usage:
